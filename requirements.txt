@@ -1,0 +1,5 @@
+flask
+pandas
+lxml
+matplotlib
+mysql-connector-python
